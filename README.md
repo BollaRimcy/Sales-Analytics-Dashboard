@@ -1,7 +1,9 @@
 **** Sales Annual Report 2024 – Excel Dashboard ****
 
 ** Project Overview **
+
 This project is an interactive Sales Analytics Dashboard built using Microsoft Excel.
+
 The goal of this project is to analyze annual sales performance and generate meaningful business insights using data visualization and simple Excel formulas.
 
 The dataset was created and structured manually, and insights were derived using Pivot Tables and interactive slicers.
