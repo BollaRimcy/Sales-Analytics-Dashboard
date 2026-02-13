@@ -23,41 +23,69 @@ The dataset was created and structured manually, and insights were derived using
 -Interactive Filters using Slicers (Month, Category, Channel)
 
 **Tools & Techniques Used **
+
 -Microsoft Excel
+
 -Pivot Tables
+
 -Charts (Bar, Line, Pie)
+
 -Slicers
 
 Formulas:
+
 SUM()
+
 COUNT()
+
 IF()
+
 Percentage Calculations
 
 ** Dataset Details **
+
 -Created a custom dataset including:
+
 -Order ID
+
 -Order Date (Month-wise data)
+
 -Customer Gender
+
 -Age Group
+
 -Product Category
+
 -Sales Channel (Amazon, Flipkart, Meesho, Myntra)
+
 -Order Status (Delivered, Cancelled, Returned)
+
 -State
+
 -Sales Amount
+
 -Designed the dataset to replicate realistic sales scenarios.
+
 -Applied data structuring and formatting techniques for analysis.
 
 ** Key Insights **
+
 -Identified top-performing states based on total sales.
+
 -Analyzed customer demographics (age & gender).
+
 -Compared sales contribution from different online platforms.
+
 -Evaluated order success rate and return percentage.
 
 ** Learning Outcomes **
+
 -Improved data cleaning and structuring skills.
+
 -Gained hands-on experience in building interactive dashboards.
+
 -Learned how to transform raw data into business insights.
+
 -Understood real-world sales performance analysis.
 
 ** Conclusion **
