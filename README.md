@@ -61,4 +61,5 @@ Percentage Calculations
 -Understood real-world sales performance analysis.
 
 ** Conclusion **
+
 This project demonstrates my ability to analyze structured data, create professional dashboards, and extract actionable insights using Excel. It reflects my foundation in data analytics and business intelligence.
